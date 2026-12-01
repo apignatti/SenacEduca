@@ -77,7 +77,8 @@
             dtgAlunos.EnableHeadersVisualStyles = false;
             dtgAlunos.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
             dtgAlunos.GridColor = Color.FromArgb(255, 255, 255);
-            dtgAlunos.Location = new Point(6, 230);
+            dtgAlunos.Location = new Point(5, 172);
+            dtgAlunos.Margin = new Padding(3, 2, 3, 2);
             dtgAlunos.Name = "dtgAlunos";
             dtgAlunos.ReadOnly = true;
             dtgAlunos.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
@@ -93,7 +94,7 @@
             dtgAlunos.RowHeadersWidth = 51;
             dtgAlunos.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
             dtgAlunos.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dtgAlunos.Size = new Size(770, 244);
+            dtgAlunos.Size = new Size(674, 174);
             dtgAlunos.TabIndex = 1;
             // 
             // colId
@@ -159,12 +160,12 @@
             materialCard1.Controls.Add(txtNome);
             materialCard1.Depth = 0;
             materialCard1.ForeColor = Color.FromArgb(222, 0, 0, 0);
-            materialCard1.Location = new Point(6, 82);
-            materialCard1.Margin = new Padding(17);
+            materialCard1.Location = new Point(5, 62);
+            materialCard1.Margin = new Padding(15, 13, 15, 13);
             materialCard1.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             materialCard1.Name = "materialCard1";
-            materialCard1.Padding = new Padding(17);
-            materialCard1.Size = new Size(770, 143);
+            materialCard1.Padding = new Padding(15, 13, 15, 13);
+            materialCard1.Size = new Size(674, 103);
             materialCard1.TabIndex = 0;
             // 
             // btnFiltrar
@@ -176,12 +177,12 @@
             btnFiltrar.HighEmphasis = true;
             btnFiltrar.Icon = null;
             btnFiltrar.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            btnFiltrar.Location = new Point(642, 80);
+            btnFiltrar.Location = new Point(562, 60);
             btnFiltrar.Margin = new Padding(0);
             btnFiltrar.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             btnFiltrar.Name = "btnFiltrar";
             btnFiltrar.NoAccentTextColor = Color.Empty;
-            btnFiltrar.Size = new Size(117, 50);
+            btnFiltrar.Size = new Size(102, 29);
             btnFiltrar.TabIndex = 13;
             btnFiltrar.Text = "Filtrar";
             btnFiltrar.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
@@ -196,7 +197,7 @@
             cboTurma.Depth = 0;
             cboTurma.DisplayMember = "Descricao";
             cboTurma.DrawMode = DrawMode.OwnerDrawVariable;
-            cboTurma.DropDownHeight = 218;
+            cboTurma.DropDownHeight = 174;
             cboTurma.DropDownStyle = ComboBoxStyle.DropDownList;
             cboTurma.DropDownWidth = 121;
             cboTurma.Font = new Font("Microsoft Sans Serif", 17.5F, FontStyle.Bold, GraphicsUnit.Pixel);
@@ -204,12 +205,13 @@
             cboTurma.FormattingEnabled = true;
             cboTurma.Hint = "Turma";
             cboTurma.IntegralHeight = false;
-            cboTurma.ItemHeight = 54;
-            cboTurma.Location = new Point(11, 77);
+            cboTurma.ItemHeight = 43;
+            cboTurma.Location = new Point(10, 49);
+            cboTurma.Margin = new Padding(3, 2, 3, 2);
             cboTurma.MaxDropDownItems = 4;
             cboTurma.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
             cboTurma.Name = "cboTurma";
-            cboTurma.Size = new Size(270, 60);
+            cboTurma.Size = new Size(237, 49);
             cboTurma.StartIndex = 0;
             cboTurma.TabIndex = 5;
             cboTurma.ValueMember = "Id";
@@ -229,7 +231,8 @@
             txtCPF.Hint = "CPF";
             txtCPF.InsertKeyMode = InsertKeyMode.Default;
             txtCPF.LeadingIcon = null;
-            txtCPF.Location = new Point(568, 11);
+            txtCPF.Location = new Point(497, 8);
+            txtCPF.Margin = new Padding(3, 2, 3, 2);
             txtCPF.Mask = "000,000,000-00";
             txtCPF.MaxLength = 32767;
             txtCPF.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
@@ -246,7 +249,7 @@
             txtCPF.SelectionLength = 0;
             txtCPF.SelectionStart = 0;
             txtCPF.ShortcutsEnabled = true;
-            txtCPF.Size = new Size(191, 60);
+            txtCPF.Size = new Size(167, 48);
             txtCPF.SkipLiterals = true;
             txtCPF.TabIndex = 4;
             txtCPF.TabStop = false;
@@ -270,7 +273,8 @@
             txtNome.Hint = "Nome";
             txtNome.ImeMode = ImeMode.Off;
             txtNome.LeadingIcon = null;
-            txtNome.Location = new Point(11, 11);
+            txtNome.Location = new Point(10, 4);
+            txtNome.Margin = new Padding(3, 2, 3, 2);
             txtNome.MaxLength = 32767;
             txtNome.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
             txtNome.Name = "txtNome";
@@ -282,21 +286,24 @@
             txtNome.SelectionLength = 0;
             txtNome.SelectionStart = 0;
             txtNome.ShortcutsEnabled = true;
-            txtNome.Size = new Size(551, 60);
+            txtNome.Size = new Size(482, 48);
             txtNome.TabIndex = 2;
             txtNome.TabStop = false;
             txtNome.TextAlign = HorizontalAlignment.Left;
             txtNome.TrailingIcon = null;
             txtNome.UseSystemPasswordChar = false;
+            txtNome.Click += txtNome_Click;
             // 
             // FrmAlunoLocalizar
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(784, 480);
+            ClientSize = new Size(686, 360);
             Controls.Add(dtgAlunos);
             Controls.Add(materialCard1);
+            Margin = new Padding(3, 2, 3, 2);
             Name = "FrmAlunoLocalizar";
+            Padding = new Padding(3, 64, 3, 2);
             Text = "FrmAlunoLocalizar";
             Load += FrmAlunoLocalizar_Load;
             ((System.ComponentModel.ISupportInitialize)dtgAlunos).EndInit();

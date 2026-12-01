@@ -8,6 +8,7 @@ namespace Senac.ADS.PPFA.SenacEduca.WinForms
     public partial class FrmAlunoLocalizar : MaterialForm
     {
         private SenacEducaContext Context;
+
         private BindingListView<AlunoViewModel> datasource;
 
         public FrmAlunoLocalizar(SenacEducaContext context)
@@ -62,6 +63,11 @@ namespace Senac.ADS.PPFA.SenacEduca.WinForms
             {
                 datasource.ApplyFilter(aluno => aluno.TurmaDescricao!.Equals(cboTurma.Text));
             }
+        }
+
+        private void txtNome_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
